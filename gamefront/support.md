@@ -19,6 +19,10 @@ Switch Game mode off from the same menu to get a normal browser page again.
 
 The start page lists your bookmarks. Add one from the page menu while a site is open. Swipe left on a bookmark to delete it. A fresh install comes with a few popular browser games to try; they can be deleted like any other bookmark.
 
+## Gamefront Pro
+
+Game mode is free for 7 days after you install Gamefront. After that it needs Gamefront Pro, a one-time purchase that keeps Game mode on every site, forever. There is no subscription. Browsing without Game mode stays free. If you already bought Pro, use **Restore Purchases** on the Gamefront Pro screen, reachable from the start page.
+
 ## Common questions
 
 **A game shows a mobile or "unsupported browser" page.** Switch Game mode on for that site, then reload.
@@ -27,7 +31,13 @@ The start page lists your bookmarks. Add one from the page menu while a site is 
 
 **I need to type into the game.** Tap the keyboard icon in the bar at the bottom of the screen.
 
+**Game mode switched itself off.** The 7 free days are over. Tap **Get Gamefront Pro** on the start page, or the Game mode toggle in the page menu, to unlock it.
+
 **Does Gamefront include any games?** No. It is a browser. Each game runs on its own website and needs its own account.
+
+## Terms of use
+
+Gamefront is provided as is, with no warranty. Purchases are governed by Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## Contact
 

@@ -22,6 +22,10 @@ When you open a website, your device connects to that website directly. The site
 
 Purchases and downloads go through the App Store and are covered by Apple's privacy policy.
 
+## Purchases
+
+Gamefront Pro is sold through Apple's in-app purchase system. Apple processes the payment and tells Gamefront only whether you own Pro. Gamefront never sees your payment details. The date you first opened the app is stored on your device to count the free days of Game mode. Purchases are covered by Apple's privacy policy.
+
 ## Children
 
 Gamefront is a general-purpose browser and can open any website, so it is rated for adults in the App Store.
